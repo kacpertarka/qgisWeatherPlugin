@@ -1,0 +1,10 @@
+[general]
+name=QGiSWeatherPlugin 
+qgisMinimumVersion=3.40
+description=A testing plugin to fetch and display real-time temperature for selected location.
+version=1.0
+author=Kacper Tarka
+email=kacper.tarka00@gmail.com
+repository=https://github.com/kacpertarka/qgisWeatherPlugin
+category=Plugins
+keywords=weather, temperature, coordinates
